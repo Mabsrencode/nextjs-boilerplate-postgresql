@@ -4,7 +4,7 @@ A production-ready, scalable Next.js boilerplate with PostgreSQL database, TanSt
 
 ## Features
 
-- ⚡ **Next.js 15** with App Router
+- ⚡ **Next.js 16** with App Router
 - 🗄️ **PostgreSQL** with Prisma ORM
 - 🔐 **BetterAuth** for authentication (email/password + social providers ready)
 - 📊 **TanStack Query** for server state management
